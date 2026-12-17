@@ -1,0 +1,23 @@
+def factorial(n):
+    if n<0:
+        return None
+    result=1
+    for i in range(2,n+1):
+        result*=i
+    return result  
+
+
+n=int(input("Enter the number:"))
+fact=factorial(n)
+if fact is None:
+    print("INVALID")
+else:
+    print("Factorial: ",fact)  
+    
+def sim_int(p,t,r=0.8):
+    return(p*t*r)/100    
+    
+p=float("")   
+t=float()
+print("Simple interest",sim_int)   
+
